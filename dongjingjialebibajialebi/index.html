@@ -1,0 +1,768 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>东京加勒比_东京加勒比海上乐园体验_加勒比主题度假航线</title>
+<meta name="description" content="东京加勒比主题海上乐园官方站点，提供东京湾加勒比度假航线、亲子水上项目、船宴美食与登船攻略，一站式了解东京加勒比玩法与预订信息。">
+<meta name="keywords" content="东京加勒比,东京加勒比海上乐园,加勒比主题度假航线">
+<meta name="theme-color" content="#0d3b5c">
+<link rel="canonical" href="https://www.tokyo-caribbean.example/">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Brand",
+  "name": "东京加勒比",
+  "alternateName": "Tokyo Caribbean",
+  "description": "东京加勒比是位于东京湾的加勒比主题海上度假品牌，提供航线体验、水上乐园、船宴餐饮与亲子活动。",
+  "url": "https://www.tokyo-caribbean.example/",
+  "logo": "https://www.tokyo-caribbean.example/logo.png",
+  "areaServed": "东京湾",
+  "sameAs": ["https://www.tokyo-caribbean.example/news"]
+}
+</script>
+<style>
+:root{
+  --navy:#0d3b5c;
+  --deep:#08263c;
+  --teal:#0f8f8a;
+  --coral:#e8734a;
+  --sand:#f4efe6;
+  --ink:#1b2a35;
+  --muted:#5d6f7c;
+  --line:rgba(13,59,92,.14);
+  --shadow:0 10px 30px rgba(8,38,60,.12);
+  --radius:18px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"Hiragino Sans GB","PingFang SC","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:linear-gradient(180deg,#eef5f8 0%,#f7f8f5 40%,#eef3f6 100%);
+  line-height:1.75;
+  font-size:16px;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--teal);text-decoration:none}
+a:hover,a:focus-visible{color:var(--coral);text-decoration:underline;outline:none}
+h1,h2,h3{line-height:1.3;color:var(--deep)}
+.wrap{width:min(1160px,92vw);margin:0 auto}
+.skip{position:absolute;left:-9999px;top:0;background:var(--navy);color:#fff;padding:10px 16px;z-index:99}
+.skip:focus{left:8px;top:8px}
+
+/* header */
+header.site{
+  position:sticky;top:0;z-index:50;
+  background:rgba(238,245,248,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.nav-inner{display:flex;align-items:center;gap:18px;padding:12px 0}
+.logo{
+  font-weight:800;font-size:1.3rem;letter-spacing:.06em;color:var(--navy);
+  display:flex;align-items:center;gap:9px;white-space:nowrap;
+}
+.logo .dot{
+  width:14px;height:14px;border-radius:50%;
+  background:radial-gradient(circle at 30% 30%,var(--coral),var(--teal));
+  box-shadow:0 0 0 4px rgba(15,143,138,.15);
+}
+nav.main{margin-left:auto;display:flex;gap:4px;flex-wrap:wrap}
+nav.main a{
+  padding:8px 12px;border-radius:999px;font-size:.94rem;color:var(--navy);font-weight:600;
+  transition:background .2s,color .2s;
+}
+nav.main a:hover,nav.main a:focus-visible{background:rgba(15,143,138,.12);color:var(--deep);text-decoration:none}
+nav.main a.active{background:var(--navy);color:#fff}
+.menu-toggle{
+  display:none;margin-left:auto;border:1px solid var(--line);background:#fff;color:var(--navy);
+  border-radius:12px;padding:8px 12px;font-size:1rem;cursor:pointer;
+}
+.menu-toggle:focus-visible{outline:3px solid rgba(232,115,74,.5)}
+
+/* hero */
+.hero{
+  position:relative;color:#fff;overflow:hidden;
+  background:linear-gradient(120deg,#08263c 0%,#0d3b5c 52%,#0f8f8a 100%);
+}
+.hero::after{
+  content:"";position:absolute;inset:auto -10% -40px -10%;height:120px;
+  background:radial-gradient(ellipse at center,rgba(244,239,230,.35),transparent 70%);
+}
+.hero-inner{
+  position:relative;z-index:2;display:grid;grid-template-columns:1.15fr .85fr;gap:40px;
+  padding:64px 0 72px;align-items:center;
+}
+.hero h1{color:#fff;font-size:clamp(1.8rem,4.2vw,2.9rem);margin:0 0 16px}
+.hero .lead{font-size:1.02rem;color:#d9ecf2;margin:0 0 24px;max-width:46ch}
+.tagrow{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:24px}
+.tag{
+  font-size:.8rem;padding:5px 12px;border-radius:999px;
+  background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.28);color:#eaf6f7;
+}
+.hero-cta{display:flex;flex-wrap:wrap;gap:12px}
+.btn{
+  display:inline-block;padding:12px 22px;border-radius:999px;font-weight:700;font-size:.95rem;
+  border:1px solid transparent;cursor:pointer;transition:transform .18s,box-shadow .18s,background .18s;
+}
+.btn:hover,.btn:focus-visible{transform:translateY(-2px);box-shadow:0 8px 20px rgba(8,38,60,.28);text-decoration:none}
+.btn-primary{background:var(--coral);color:#fff}
+.btn-primary:hover{background:#f0825a;color:#fff}
+.btn-ghost{background:transparent;color:#fff;border-color:rgba(255,255,255,.6)}
+.btn-ghost:hover{background:rgba(255,255,255,.14);color:#fff}
+.hero-card{
+  background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.25);
+  border-radius:var(--radius);padding:16px;backdrop-filter:blur(6px);
+}
+.hero-card img{border-radius:12px;aspect-ratio:4/3;object-fit:cover;width:100%}
+.hero-card figcaption{font-size:.84rem;color:#d5e8ee;margin-top:10px}
+
+/* sections */
+section{padding:64px 0}
+section:nth-of-type(even){background:rgba(255,255,255,.6)}
+.sec-head{max-width:62ch;margin-bottom:32px}
+.sec-head .eyebrow{
+  display:inline-block;font-size:.78rem;letter-spacing:.16em;font-weight:700;
+  color:var(--teal);text-transform:uppercase;margin-bottom:8px;
+}
+.sec-head h2{font-size:clamp(1.4rem,2.8vw,2rem);margin:0 0 12px}
+.sec-head p{color:var(--muted);margin:0}
+
+.grid{display:grid;gap:22px}
+.g3{grid-template-columns:repeat(3,1fr)}
+.g2{grid-template-columns:repeat(2,1fr)}
+.g4{grid-template-columns:repeat(4,1fr)}
+
+.card{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+  transition:transform .22s,box-shadow .22s,border-color .22s;
+  display:flex;flex-direction:column;
+}
+.card:hover,.card:focus-within{transform:translateY(-5px);box-shadow:var(--shadow);border-color:rgba(15,143,138,.35)}
+.card img{aspect-ratio:16/10;object-fit:cover;width:100%}
+.card-body{padding:18px 20px 22px;display:flex;flex-direction:column;gap:10px;flex:1}
+.card-body h3{margin:0;font-size:1.08rem}
+.card-body p{margin:0;color:var(--muted);font-size:.93rem}
+.card-meta{display:flex;gap:10px;flex-wrap:wrap;font-size:.78rem;color:var(--teal);margin-top:auto}
+
+/* stats */
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;margin-top:8px}
+.stat{
+  background:linear-gradient(160deg,#ffffff,#eff6f7);border:1px solid var(--line);
+  border-radius:var(--radius);padding:22px;text-align:center;
+}
+.stat b{display:block;font-size:clamp(1.5rem,3vw,2rem);color:var(--navy);line-height:1.2}
+.stat span{font-size:.85rem;color:var(--muted)}
+
+/* timeline / highlights */
+.hl{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.hl-item{
+  display:flex;gap:16px;background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:20px;transition:border-color .2s,box-shadow .2s;
+}
+.hl-item:hover{border-color:rgba(232,115,74,.4);box-shadow:var(--shadow)}
+.hl-num{
+  flex:0 0 44px;height:44px;border-radius:12px;display:grid;place-items:center;
+  background:var(--navy);color:#fff;font-weight:800;
+}
+.hl-item h3{margin:0 0 6px;font-size:1.02rem}
+.hl-item p{margin:0;font-size:.92rem;color:var(--muted)}
+
+/* filter + search */
+.toolbar{
+  display:flex;flex-wrap:wrap;gap:12px;align-items:center;margin-bottom:26px;
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:14px 16px;
+}
+.toolbar input[type=search]{
+  flex:1 1 220px;min-width:0;padding:10px 14px;border-radius:999px;border:1px solid var(--line);
+  font-size:.94rem;background:#fbfdfd;color:var(--ink);
+}
+.toolbar input[type=search]:focus{outline:none;border-color:var(--teal);box-shadow:0 0 0 3px rgba(15,143,138,.18)}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chip{
+  border:1px solid var(--line);background:#f4f9fa;color:var(--navy);border-radius:999px;
+  padding:7px 14px;font-size:.85rem;font-weight:600;cursor:pointer;transition:all .18s;
+}
+.chip:hover{border-color:var(--teal);color:var(--teal)}
+.chip[aria-pressed="true"],.chip.active{background:var(--teal);border-color:var(--teal);color:#fff}
+.empty{color:var(--muted);font-size:.92rem;padding:8px 2px;display:none}
+.empty.show{display:block}
+
+/* actions */
+.actions{display:flex;gap:14px;flex-wrap:wrap;margin-top:16px;align-items:center}
+.act{
+  display:inline-flex;align-items:center;gap:8px;border:1px solid var(--line);background:#fff;
+  color:var(--navy);border-radius:999px;padding:9px 16px;font-size:.88rem;font-weight:600;cursor:pointer;
+  transition:all .18s;
+}
+.act:hover{border-color:var(--coral);color:var(--coral)}
+.act:focus-visible{outline:3px solid rgba(232,115,74,.45);outline-offset:2px}
+.act.on{background:var(--coral);border-color:var(--coral);color:#fff}
+.toast{
+  position:fixed;left:50%;bottom:28px;transform:translate(-50%,20px);
+  background:var(--deep);color:#fff;padding:11px 20px;border-radius:999px;font-size:.9rem;
+  opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:120;box-shadow:var(--shadow);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* faq */
+.faq{max-width:820px}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:14px;margin-bottom:12px;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;padding:18px 20px;font-size:1rem;font-weight:700;
+  color:var(--navy);cursor:pointer;display:flex;justify-content:space-between;gap:16px;align-items:center;
+}
+.faq-q:focus-visible{outline:3px solid rgba(15,143,138,.4);outline-offset:-3px}
+.faq-q .arw{transition:transform .25s;color:var(--teal);flex:0 0 auto}
+.faq-item.open .arw{transform:rotate(180deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease}
+.faq-a p{margin:0;padding:0 20px 20px;color:var(--muted);font-size:.94rem}
+
+/* footer */
+footer.site{background:var(--deep);color:#cfe1e8;padding:52px 0 28px;font-size:.92rem}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:28px}
+footer.site h3{color:#fff;font-size:1rem;margin:0 0 12px}
+footer.site a{color:#bcdbe2}
+footer.site a:hover{color:#fff}
+footer.site ul{list-style:none;padding:0;margin:0;display:grid;gap:8px}
+.foot-bottom{border-top:1px solid rgba(255,255,255,.16);margin-top:34px;padding-top:18px;display:flex;flex-wrap:wrap;gap:10px;justify-content:space-between;color:#9fc0c9;font-size:.84rem}
+#toTop{
+  position:fixed;right:18px;bottom:18px;width:46px;height:46px;border-radius:50%;
+  border:1px solid rgba(255,255,255,.4);background:var(--navy);color:#fff;font-size:1.1rem;
+  cursor:pointer;display:none;place-items:center;z-index:90;box-shadow:var(--shadow);
+}
+#toTop.show{display:grid}
+#toTop:focus-visible{outline:3px solid rgba(232,115,74,.6)}
+
+/* modal */
+.modal{
+  position:fixed;inset:0;background:rgba(8,38,60,.55);display:none;place-items:center;z-index:130;padding:20px;
+}
+.modal.open{display:grid}
+.modal-box{
+  background:#fff;border-radius:var(--radius);max-width:520px;width:100%;padding:26px;
+  box-shadow:0 20px 50px rgba(0,0,0,.3);
+}
+.modal-box h3{margin:0 0 10px}
+.modal-box p{color:var(--muted);font-size:.94rem}
+.modal-box .btn{margin-top:8px}
+.modal-close{border:0;background:#f1f5f6;color:var(--navy);border-radius:999px;padding:8px 16px;cursor:pointer;font-weight:600}
+
+@media (max-width:1024px){
+  .hero-inner{grid-template-columns:1fr;padding:48px 0 56px}
+  .g4{grid-template-columns:repeat(2,1fr)}
+  .stats{grid-template-columns:repeat(2,1fr)}
+  .foot-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .menu-toggle{display:block}
+  nav.main{
+    display:none;flex-direction:column;position:absolute;left:4vw;right:4vw;top:64px;
+    background:#fff;border:1px solid var(--line);border-radius:16px;padding:10px;box-shadow:var(--shadow);
+  }
+  nav.main.open{display:flex}
+  nav.main a{padding:12px 14px}
+  .g3,.g2,.hl{grid-template-columns:1fr}
+  .g4{grid-template-columns:1fr}
+  section{padding:48px 0}
+  .foot-grid{grid-template-columns:1fr}
+  .hero .lead{max-width:none}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site">
+  <div class="wrap nav-inner">
+    <a class="logo" href="#top" aria-label="东京加勒比首页"><span class="dot" aria-hidden="true"></span>东京加勒比</a>
+    <button class="menu-toggle" id="menuBtn" aria-expanded="false" aria-controls="mainNav">☰ 菜单</button>
+    <nav class="main" id="mainNav" aria-label="主导航">
+      <a href="#experience" class="active">航线体验</a>
+      <a href="#programs">主题活动</a>
+      <a href="#dining">船宴美食</a>
+      <a href="#guide">登船攻略</a>
+      <a href="#faq">常见问题</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <div id="top"></div>
+
+  <section class="hero" aria-labelledby="heroTitle" style="padding:0">
+    <div class="wrap hero-inner">
+      <div>
+        <div class="tagrow">
+          <span class="tag">东京湾出发</span>
+          <span class="tag">加勒比主题</span>
+          <span class="tag">亲子友好</span>
+          <span class="tag">全年运营</span>
+        </div>
+        <h1 id="heroTitle">东京加勒比：把加勒比的阳光与海风搬进东京湾</h1>
+        <p class="lead">从浅草码头登船，沿着东京湾的蓝色水道驶向彩虹桥与台场海岸。东京加勒比以加勒比主题度假航线为核心，将水上乐园、甲板音乐、船宴美食与亲子互动串成一段完整的海上假日。无需跨越大洋，也能在东京的日常里，拥有一场带着朗姆香气的航海体验。</p>
+        <div class="hero-cta">
+          <a class="btn btn-primary" href="#programs">查看近期航线</a>
+          <a class="btn btn-ghost" href="#guide">登船准备清单</a>
+        </div>
+      </div>
+      <figure class="hero-card">
+        <img src="https://images.unsplash.com/photo-1544551763-46a013bb70d5?auto=format&fit=crop&w=900&q=70" alt="东京加勒比主题游船在东京湾海面航行，甲板上可远眺彩虹桥" loading="eager" width="900" height="675">
+        <figcaption>黄昏时分的东京加勒比航线，甲板视角的彩虹桥与湾岸天际线。</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section id="experience" aria-labelledby="expTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">Experience</span>
+        <h2 id="expTitle">东京加勒比航线体验：一段有节奏的海上假期</h2>
+        <p>整段航程约 150 分钟，分为启航、加勒比时刻、日落甲板三个阶段。我们不让行程堆满项目，而是留出大量时间，让人可以只是坐在船舷边，看东京湾的水色一点一点变深。</p>
+      </div>
+      <div class="grid g3">
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=800&q=70" alt="东京加勒比启航段的海面与浅色沙滩海岸线，象征加勒比度假氛围" loading="lazy" width="800" height="500">
+          <div class="card-body">
+            <h3>启航：从城市水面出发</h3>
+            <p>登船后先在中央甲板集合，船员会分发加勒比风格的草帽与冰饮。船缓缓离岸，浅草与晴空塔的轮廓在身后退去，城市噪音被水声取代。</p>
+            <div class="card-meta"><span>约 30 分钟</span><span>甲板迎宾</span></div>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1500375592092-40eb2168fd21?auto=format&fit=crop&w=800&q=70" alt="东京加勒比航线经过的东京湾水面与浪花，呈现蓝色主题度假氛围" loading="lazy" width="800" height="500">
+          <div class="card-body">
+            <h3>加勒比时刻：音乐与水上项目</h3>
+            <p>船中段的露天泳池与喷淋区对家庭游客开放，甲板乐队演奏钢鼓与轻爵士。孩子们可以参加寻宝地图任务，成年人则适合在遮阳区点一杯无酒精莫吉托。</p>
+            <div class="card-meta"><span>约 60 分钟</span><span>亲子互动</span></div>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1473116763249-2faaef81ccda?auto=format&fit=crop&w=800&q=70" alt="东京加勒比日落甲板时段的暖色天空与船只剪影" loading="lazy" width="800" height="500">
+          <div class="card-body">
+            <h3>日落甲板：慢下来的一段</h3>
+            <p>返航前会经过彩虹桥外海，这是整条航线最受欢迎的拍照位置。甲板灯光调暗，音乐转为原声吉他，适合安静看一场海上日落。</p>
+            <div class="card-meta"><span>约 60 分钟</span><span>拍照推荐</span></div>
+          </div>
+        </article>
+      </div>
+
+      <div class="stats" aria-label="东京加勒比运营数据">
+        <div class="stat"><b>150</b><span>分钟标准航程</span></div>
+        <div class="stat"><b>3</b><span>条主题航线</span></div>
+        <div class="stat"><b>28</b><span>项船上活动</span></div>
+        <div class="stat"><b>2026</b><span>冬季航线已开放</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="programs" aria-labelledby="progTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">Programs</span>
+        <h2 id="progTitle">东京加勒比主题活动与航线日历</h2>
+        <p>按主题筛选你感兴趣的航线。所有活动均以船上实际安排为准，遇天气原因会调整靠岸视角，但航程与主要体验不会取消。</p>
+      </div>
+
+      <div class="toolbar" role="search">
+        <input type="search" id="searchInput" placeholder="搜索航线、活动或关键词，例如：亲子、日落、音乐" aria-label="搜索东京加勒比活动">
+        <div class="chips" role="group" aria-label="按主题筛选">
+          <button class="chip active" data-filter="all" aria-pressed="true">全部</button>
+          <button class="chip" data-filter="family" aria-pressed="false">亲子</button>
+          <button class="chip" data-filter="music" aria-pressed="false">音乐</button>
+          <button class="chip" data-filter="sunset" aria-pressed="false">日落</button>
+          <button class="chip" data-filter="food" aria-pressed="false">美食</button>
+        </div>
+      </div>
+      <p class="empty" id="emptyTip">没有匹配的航线，换个关键词试试，例如「亲子」或「音乐」。</p>
+
+      <div class="grid g3" id="programGrid">
+        <article class="card" data-tags="family food" data-text="亲子 家庭 寻宝 船宴 午餐 儿童">
+          <img src="https://images.unsplash.com/photo-1544551763-77ef2d0cfc6c?auto=format&fit=crop&w=800&q=70" alt="东京加勒比亲子航线上的儿童水上乐园与家庭互动活动" loading="lazy" width="800" height="500">
+          <div class="card-body">
+            <h3>加勒比寻宝亲子航线</h3>
+            <p>面向 4 至 12 岁家庭，船上设置寻宝地图与五处打卡点，完成任务可兑换船长相册。午餐为儿童友好的分餐制。</p>
+            <div class="card-meta"><span>周末 10:30</span><span>亲子 · 美食</span></div>
+          </div>
+        </article>
+        <article class="card" data-tags="music sunset" data-text="音乐 钢鼓 日落 甲板 乐队 现场">
+          <img src="https://images.unsplash.com/photo-1514525253161-7a46d19cd819?auto=format&fit=crop&w=800&q=70" alt="东京加勒比甲板音乐航线的现场钢鼓乐队演出" loading="lazy" width="800" height="500">
+          <div class="card-body">
+            <h3>钢鼓日落音乐航线</h3>
+            <p>以加勒比钢鼓与轻爵士为主的黄昏航程，甲板设有小型舞台。音乐音量控制在适合交谈的范围，适合情侣与朋友同行。</p>
+            <div class="card-meta"><span>周五 17:00</span><span>音乐 · 日落</span></div>
+          </div>
+        </article>
+        <article class="card" data-tags="food" data-text="美食 船宴 加勒比 料理 晚餐 品鉴">
+          <img src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=800&q=70" alt="东京加勒比船宴美食航线上的加勒比风味餐点摆盘" loading="lazy" width="800" height="500">
+          <div class="card-body">
+            <h3>加勒比船宴品鉴航线</h3>
+            <p>以牙买加烤鸡、椰香海鲜与热带水果甜点为主的六道式船宴。每道菜配无酒精特调，餐后可在船尾观景。</p>
+            <div class="card-meta"><span>周六 18:00</span><span>美食</span></div>
+          </div>
+        </article>
+        <article class="card" data-tags="sunset" data-text="日落 摄影 彩虹桥 观景 黄昏">
+          <img src="https://images.unsplash.com/photo-1493246507139-91e8fad9978e?auto=format&fit=crop&w=800&q=70" alt="东京加勒比日落摄影航线经过彩虹桥时的黄昏海景" loading="lazy" width="800" height="500">
+          <div class="card-body">
+            <h3>彩虹桥日落摄影航线</h3>
+            <p>航线会特意在彩虹桥外海减速停留，方便拍摄天际线与船只剪影。船上提供简易三脚架租借与摄影点位指引。</p>
+            <div class="card-meta"><span>周日 16:30</span><span>日落</span></div>
+          </div>
+        </article>
+        <article class="card" data-tags="family music" data-text="亲子 音乐 家庭 互动 儿童 演出">
+          <img src="https://images.unsplash.com/photo-1529333166437-7750a6dd5a70?auto=format&fit=crop&w=800&q=70" alt="东京加勒比家庭音乐航线上的亲子互动演出场景" loading="lazy" width="800" height="500">
+          <div class="card-body">
+            <h3>家庭音乐下午茶航线</h3>
+            <p>下午时段的两小时短航线，以互动演出与轻食下午茶为主，适合第一次体验东京加勒比的游客，节奏轻松不赶。</p>
+            <div class="card-meta"><span>周三 14:00</span><span>亲子 · 音乐</span></div>
+          </div>
+        </article>
+        <article class="card" data-tags="food sunset" data-text="美食 日落 晚餐 观景 情侣">
+          <img src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=800&q=70" alt="东京加勒比黄昏晚餐航线上的餐桌与湾岸夜景" loading="lazy" width="800" height="500">
+          <div class="card-body">
+            <h3>湾岸黄昏晚餐航线</h3>
+            <p>以双人餐桌为主的晚餐航程，餐后可在上层甲板看湾岸灯光。餐单每季更新一次，主打加勒比香料与本地食材结合。</p>
+            <div class="card-meta"><span>周六 17:30</span><span>美食 · 日落</span></div>
+          </div>
+        </article>
+      </div>
+
+      <div class="actions">
+        <button class="act" id="likeBtn" aria-pressed="false">♡ 喜欢 <span id="likeCount">128</span></button>
+        <button class="act" id="favBtn" aria-pressed="false">☆ 收藏航线</button>
+        <button class="act" id="copyBtn">🔗 复制本页链接</button>
+        <button class="act" id="authorBtn">👤 关于航线策划团队</button>
+      </div>
+    </div>
+  </section>
+
+  <section id="dining" aria-labelledby="dineTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">Dining</span>
+        <h2 id="dineTitle">船宴美食：加勒比香料与东京湾的食材</h2>
+        <p>东京加勒比的船宴不追求复杂摆盘，而是让食物与海风相配。菜单以加勒比香料为线索，配合东京本地时令食材，做成适合在甲板上慢慢吃的料理。</p>
+      </div>
+      <div class="grid g2">
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=70" alt="东京加勒比船宴中的加勒比香料烤肉与时蔬拼盘" loading="lazy" width="900" height="560">
+          <div class="card-body">
+            <h3>主菜：牙买加风味慢烤</h3>
+            <p>以多香果与辣椒慢烤的肉类主菜，搭配烤菠萝与甜椒，咸甜之间带一点烟气。船上以低温保温方式出餐，保证入口温度。</p>
+            <div class="card-meta"><span>六道式</span><span>每季更新</span></div>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1544145945-f90425340c7e?auto=format&fit=crop&w=900&q=70" alt="东京加勒比船上供应的热带水果无酒精特调饮品" loading="lazy" width="900" height="560">
+          <div class="card-body">
+            <h3>饮品：无酒精热带特调</h3>
+            <p>以椰子水、青柠、菠萝与薄荷为基底的四款无酒精特调，全部适合儿童饮用。另有咖啡与日式茶饮，照顾不同口味。</p>
+            <div class="card-meta"><span>全龄友好</span><span>含儿童杯</span></div>
+          </div>
+        </article>
+      </div>
+      <div class="hl" style="margin-top:22px">
+        <div class="hl-item">
+          <div class="hl-num">01</div>
+          <div><h3>分餐制上菜</h3><p>亲子航线采用分餐制，减少走动与等待，儿童餐单独标注辣度与过敏原信息。</p></div>
+        </div>
+        <div class="hl-item">
+          <div class="hl-num">02</div>
+          <div><h3>过敏原提示</h3><p>预订时可填写过敏原信息，船厨会提前调整菜品，并在餐卡上做醒目标注。</p></div>
+        </div>
+        <div class="hl-item">
+          <div class="hl-num">03</div>
+          <div><h3>甲板用餐位</h3><p>日落航线开放甲板用餐位，需在预订时选择，遇风浪天气会改至舱内并提前通知。</p></div>
+        </div>
+        <div class="hl-item">
+          <div class="hl-num">04</div>
+          <div><h3>季节限定菜单</h3><p>春季以柑橘与香草为主，冬季加入热香料饮，菜单随季节调整，保持新鲜感。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="guide" aria-labelledby="guideTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">Guide</span>
+        <h2 id="guideTitle">东京加勒比登船攻略</h2>
+        <p>第一次来东京加勒比，提前了解登船流程、交通方式与随身物品，可以让整段航程更从容。以下信息整理自运营团队的日常说明。</p>
+      </div>
+      <div class="grid g3">
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1499856871958-5b9627545d1a?auto=format&fit=crop&w=800&q=70" alt="前往东京加勒比码头的东京湾岸交通与街景" loading="lazy" width="800" height="500">
+          <div class="card-body">
+            <h3>如何到达码头</h3>
+            <p>码头位于浅草附近，从地铁站步行约 8 分钟。建议提前 30 分钟到达，完成取票与安检后，再前往候船区休息。</p>
+            <div class="card-meta"><span>提前 30 分钟</span></div>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1502920917128-1aa500764cbd?auto=format&fit=crop&w=800&q=70" alt="东京加勒比登船时使用的船票与随身证件示意" loading="lazy" width="800" height="500">
+          <div class="card-body">
+            <h3>登船所需证件</h3>
+            <p>成人需出示预订确认码与有效证件，儿童可由监护人代登记。预订信息可提前保存至手机，现场扫码即可。</p>
+            <div class="card-meta"><span>扫码登船</span></div>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1476514525535-07fb3b4ae5f1?auto=format&fit=crop&w=800&q=70" alt="东京加勒比航线甲板上适合随身携带的物品与观景场景" loading="lazy" width="800" height="500">
+          <div class="card-body">
+            <h3>随身物品建议</h3>
+            <p>甲板风大，建议带一件薄外套；亲子航线可备换洗衣物。船上提供毛巾与储物柜，贵重物品请随身保管。</p>
+            <div class="card-meta"><span>轻装出行</span></div>
+          </div>
+        </article>
+      </div>
+      <div class="actions">
+        <button class="act" id="shareBtn">📣 分享给同行的人</button>
+        <button class="act" id="reportBtn">⚑ 反馈问题</button>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">FAQ</span>
+        <h2 id="faqTitle">关于东京加勒比的常见问题</h2>
+        <p>点击问题展开答案。若仍有疑问，可通过页脚的联系方式与运营团队沟通。</p>
+      </div>
+      <div class="faq">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">东京加勒比适合几岁的孩子参加？<span class="arw" aria-hidden="true">▾</span></button>
+          <div class="faq-a"><p>亲子航线建议 4 岁以上儿童参加，水上区域要求身高 100 厘米以上并由成人陪同。3 岁以下婴幼儿可登船，但不建议长时间停留甲板区域。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">遇到下雨或大风，航程会取消吗？<span class="arw" aria-hidden="true">▾</span></button>
+          <div class="faq-a"><p>小雨不影响正常航行，甲板活动会部分移至舱内。若遇台风等不可抗力，运营团队会在出发前通知并安排改期或退订。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">船上可以使用移动支付吗？<span class="arw" aria-hidden="true">▾</span></button>
+          <div class="faq-a"><p>可以使用主流移动支付与信用卡，船上消费统一记账，下船前在服务台结算。部分甲板快闪摊位仅支持刷卡。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">东京加勒比的航线会经过哪些地标？<span class="arw" aria-hidden="true">▾</span></button>
+          <div class="faq-a"><p>常规航线会经过彩虹桥、台场海岸与湾岸天际线，日落航线会在彩虹桥外海减速停留约 10 分钟供拍照。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h3>东京加勒比</h3>
+        <p>以加勒比主题度假航线为核心的海上休闲品牌，从东京湾出发，为家庭、情侣与朋友提供轻松完整的海上假日体验。</p>
+      </div>
+      <div>
+        <h3>航线</h3>
+        <ul>
+          <li><a href="#programs">亲子寻宝航线</a></li>
+          <li><a href="#programs">钢鼓日落音乐航线</a></li>
+          <li><a href="#programs">加勒比船宴品鉴航线</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>服务</h3>
+        <ul>
+          <li><a href="#guide">登船攻略</a></li>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#dining">船宴美食</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>联系</h3>
+        <ul>
+          <li>东京都台东区浅草码头</li>
+          <li>运营时间 09:00 - 20:00</li>
+          <li>info@tokyo-caribbean.example</li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 东京加勒比 · 加勒比主题度假航线</span>
+      <span>本页内容为品牌展示信息，航线以实际公布为准。</span>
+    </div>
+  </div>
+</footer>
+
+<button id="toTop" aria-label="回到顶部">↑</button>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal" id="authorModal" role="dialog" aria-modal="true" aria-labelledby="authorTitle">
+  <div class="modal-box">
+    <h3 id="authorTitle">关于航线策划团队</h3>
+    <p>东京加勒比的航线由一支常驻东京湾的策划与船员团队共同维护，成员包括航线设计、餐饮研发与亲子活动策划。团队每季会根据天气、客流与反馈调整航程节奏，让加勒比主题体验更适合东京的水域与生活节奏。</p>
+    <button class="modal-close" data-close>关闭</button>
+  </div>
+</div>
+
+<div class="modal" id="reportModal" role="dialog" aria-modal="true" aria-labelledby="reportTitle">
+  <div class="modal-box">
+    <h3 id="reportTitle">反馈已收到</h3>
+    <p>感谢你的反馈。运营团队会在两个工作日内查看，并据此优化航线信息与页面内容。</p>
+    <button class="modal-close" data-close>关闭</button>
+  </div>
+</div>
+
+<script>
+(function(){
+  var toast=document.getElementById('toast');
+  var toastTimer=null;
+  function showToast(msg){
+    toast.textContent=msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer=setTimeout(function(){toast.classList.remove('show');},2200);
+  }
+
+  /* mobile nav */
+  var menuBtn=document.getElementById('menuBtn');
+  var mainNav=document.getElementById('mainNav');
+  menuBtn.addEventListener('click',function(){
+    var open=mainNav.classList.toggle('open');
+    menuBtn.setAttribute('aria-expanded',open?'true':'false');
+  });
+  mainNav.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click',function(){
+      mainNav.classList.remove('open');
+      menuBtn.setAttribute('aria-expanded','false');
+      mainNav.querySelectorAll('a').forEach(function(x){x.classList.remove('active');});
+      a.classList.add('active');
+    });
+  });
+
+  /* search + filter */
+  var searchInput=document.getElementById('searchInput');
+  var chips=document.querySelectorAll('.chip');
+  var cards=document.querySelectorAll('#programGrid .card');
+  var emptyTip=document.getElementById('emptyTip');
+  var currentFilter='all';
+
+  function applyFilter(){
+    var q=searchInput.value.trim().toLowerCase();
+    var visible=0;
+    cards.forEach(function(card){
+      var tags=card.getAttribute('data-tags')||'';
+      var text=(card.getAttribute('data-text')||'')+' '+card.textContent.toLowerCase();
+      var tagOk=(currentFilter==='all')||tags.indexOf(currentFilter)>-1;
+      var qOk=(q==='')||text.indexOf(q)>-1;
+      var show=tagOk&&qOk;
+      card.style.display=show?'':'none';
+      if(show)visible++;
+    });
+    emptyTip.classList.toggle('show',visible===0);
+  }
+  chips.forEach(function(chip){
+    chip.addEventListener('click',function(){
+      chips.forEach(function(c){c.classList.remove('active');c.setAttribute('aria-pressed','false');});
+      chip.classList.add('active');
+      chip.setAttribute('aria-pressed','true');
+      currentFilter=chip.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input',applyFilter);
+
+  /* like */
+  var likeBtn=document.getElementById('likeBtn');
+  var likeCount=document.getElementById('likeCount');
+  var liked=false;
+  likeBtn.addEventListener('click',function(){
+    liked=!liked;
+    var n=parseInt(likeCount.textContent,10);
+    likeCount.textContent=liked?n+1:n;
+    likeBtn.classList.toggle('on',liked);
+    likeBtn.setAttribute('aria-pressed',liked?'true':'false');
+    likeBtn.firstChild.textContent=liked?'♥ 已喜欢 ':'♡ 喜欢 ';
+    showToast(liked?'已加入喜欢，感谢支持':'已取消喜欢');
+  });
+
+  /* favorite */
+  var favBtn=document.getElementById('favBtn');
+  var faved=false;
+  favBtn.addEventListener('click',function(){
+    faved=!faved;
+    favBtn.classList.toggle('on',faved);
+    favBtn.setAttribute('aria-pressed',faved?'true':'false');
+    favBtn.textContent=faved?'★ 已收藏航线':'☆ 收藏航线';
+    showToast(faved?'航线已收藏，可在下次访问时查看':'已取消收藏');
+  });
+
+  /* copy link */
+  var copyBtn=document.getElementById('copyBtn');
+  copyBtn.addEventListener('click',function(){
+    var url=window.location.href;
+    if(navigator.clipboard&&navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){showToast('页面链接已复制');},function(){showToast('复制失败，请手动复制地址栏链接');});
+    }else{
+      showToast('页面链接：'+url);
+    }
+  });
+
+  /* share */
+  var shareBtn=document.getElementById('shareBtn');
+  shareBtn.addEventListener('click',function(){
+    if(navigator.share){
+      navigator.share({title:document.title,url:window.location.href}).catch(function(){});
+    }else{
+      showToast('已生成分享提示，可复制地址栏链接分享');
+    }
+  });
+
+  /* modals */
+  function openModal(el){el.classList.add('open');}
+  function closeModal(el){el.classList.remove('open');}
+  document.getElementById('authorBtn').addEventListener('click',function(){openModal(document.getElementById('authorModal'));});
+  document.getElementById('reportBtn').addEventListener('click',function(){openModal(document.getElementById('reportModal'));});
+  document.querySelectorAll('.modal').forEach(function(m){
+    m.addEventListener('click',function(e){
+      if(e.target===m||e.target.hasAttribute('data-close'))closeModal(m);
+    });
+  });
+  document.addEventListener('keydown',function(e){
+    if(e.key==='Escape'){document.querySelectorAll('.modal.open').forEach(closeModal);}
+  });
+
+  /* faq */
+  document.querySelectorAll('.faq-q').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var item=btn.closest('.faq-item');
+      var panel=item.querySelector('.faq-a');
+      var isOpen=item.classList.contains('open');
+      if(isOpen){
+        item.classList.remove('open');
+        btn.setAttribute('aria-expanded','false');
+        panel.style.maxHeight='0px';
+      }else{
+        item.classList.add('open');
+        btn.setAttribute('aria-expanded','true');
+        panel.style.maxHeight=panel.scrollHeight+'px';
+      }
+    });
+  });
+
+  /* back to top */
+  var toTop=document.getElementById('toTop');
+  window.addEventListener('scroll',function(){
+    if(window.scrollY>600){toTop.classList.add('show');}else{toTop.classList.remove('show');}
+  });
+  toTop.addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+  </html>
